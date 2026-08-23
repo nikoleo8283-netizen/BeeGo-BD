@@ -69,8 +69,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     sku: 'BEEGO-HYP-R01',
     images: [
       '/src/assets/images/beego_hero_bike_1787448167882.jpg',
-      '/src/assets/images/beego_apex_gt_1787448181694.jpg',
-      'https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1400&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=2400&q=90',
     ],
     badge: 'Flagship Superbike',
     isFeatured: true,
@@ -99,8 +99,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     },
     colors: [
       { name: 'Cyber Electric Gold', hex: '#FFD100', image: '/src/assets/images/beego_hero_bike_1787448167882.jpg' },
-      { name: 'Obsidian Matte Stealth', hex: '#18181B', image: '/src/assets/images/beego_apex_gt_1787448181694.jpg' },
-      { name: 'Arctic Liquid Silver', hex: '#E4E4E7', image: 'https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1400&auto=format&fit=crop' }
+      { name: 'Obsidian Matte Stealth', hex: '#18181B', image: 'https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=2400&q=90' },
+      { name: 'Arctic Liquid Silver', hex: '#E4E4E7', image: 'https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 5,
     emiStartingPerMonth: 189,
@@ -118,8 +118,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     sku: 'BEEGO-APX-GT02',
     images: [
       '/src/assets/images/beego_apex_gt_1787448181694.jpg',
-      '/src/assets/images/beego_hero_bike_1787448167882.jpg',
-      'https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=1400&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Best Seller',
     isFeatured: true,
@@ -147,8 +147,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     },
     colors: [
       { name: 'Vibrant Solar Yellow', hex: '#FFD100', image: '/src/assets/images/beego_apex_gt_1787448181694.jpg' },
-      { name: 'Graphite Carbon', hex: '#27272A', image: '/src/assets/images/beego_hero_bike_1787448167882.jpg' },
-      { name: 'Glacier Pure White', hex: '#F4F4F5', image: 'https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?q=80&w=1400&auto=format&fit=crop' }
+      { name: 'Graphite Carbon', hex: '#27272A', image: 'https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=2400&q=90' },
+      { name: 'Glacier Pure White', hex: '#F4F4F5', image: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 4,
     emiStartingPerMonth: 135,
@@ -166,8 +166,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     sku: 'BEEGO-URB-PLS03',
     images: [
       '/src/assets/images/beego_urban_pulse_1787448194163.jpg',
-      'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1400&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1558980664-769d59546b3d?q=80&w=1400&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1597687210367-a4915552d890?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Popular Choice',
     isFeatured: true,
@@ -195,8 +195,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     },
     colors: [
       { name: 'Pearl White & Solar Gold', hex: '#FFFFFF', image: '/src/assets/images/beego_urban_pulse_1787448194163.jpg' },
-      { name: 'Cyber Electric Yellow', hex: '#FFD100', image: '/src/assets/images/beego_urban_pulse_1787448194163.jpg' },
-      { name: 'Midnight Charcoal', hex: '#1E293B', image: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1400&auto=format&fit=crop' }
+      { name: 'Cyber Electric Yellow', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1597687210367-a4915552d890?auto=format&fit=crop&w=2400&q=90' },
+      { name: 'Midnight Charcoal', hex: '#1E293B', image: 'https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 3,
     emiStartingPerMonth: 69,
@@ -213,9 +213,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 18,
     sku: 'BEEGO-CYB-STR04',
     images: [
-      'https://images.unsplash.com/photo-1558981408-db0ecd8a1ee4?q=80&w=1400&auto=format&fit=crop',
-      '/src/assets/images/beego_apex_gt_1787448181694.jpg',
-      '/src/assets/images/beego_hero_bike_1787448167882.jpg'
+      'https://images.unsplash.com/photo-1558981408-db0ecd8a1ee4?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558980664-769d59546b3d?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558980664-3a031cf67ea8?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'New Launch',
     isFeatured: true,
@@ -241,8 +241,8 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: 'Circular Retro-Digital Color Matrix Gauge'
     },
     colors: [
-      { name: 'Solar Yellow & Satin Black', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1558981408-db0ecd8a1ee4?q=80&w=1400&auto=format&fit=crop' },
-      { name: 'Brushed Aluminum Silver', hex: '#D1D5DB', image: 'https://images.unsplash.com/photo-1558981408-db0ecd8a1ee4?q=80&w=1400&auto=format&fit=crop' }
+      { name: 'Solar Yellow & Satin Black', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1558981408-db0ecd8a1ee4?auto=format&fit=crop&w=2400&q=90' },
+      { name: 'Brushed Aluminum Silver', hex: '#D1D5DB', image: 'https://images.unsplash.com/photo-1558980664-769d59546b3d?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 4,
     emiStartingPerMonth: 89,
@@ -259,9 +259,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 9,
     sku: 'BEEGO-VLT-CRZ05',
     images: [
-      'https://images.unsplash.com/photo-1558980664-3a031cf67ea8?q=80&w=1400&auto=format&fit=crop',
-      '/src/assets/images/beego_hero_bike_1787448167882.jpg',
-      '/src/assets/images/beego_apex_gt_1787448181694.jpg'
+      'https://images.unsplash.com/photo-1558981359-219d6364c9c8?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558980394-a3099ed53abb?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558981420-87aa9210d906?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Touring Edition',
     isFeatured: false,
@@ -287,8 +287,8 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: '7" Beego Touring Display with Apple CarPlay & Android Auto'
     },
     colors: [
-      { name: 'Metallic Cyber Yellow', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1558980664-3a031cf67ea8?q=80&w=1400&auto=format&fit=crop' },
-      { name: 'Gloss Deep Onyx', hex: '#09090B', image: 'https://images.unsplash.com/photo-1558980664-3a031cf67ea8?q=80&w=1400&auto=format&fit=crop' }
+      { name: 'Metallic Cyber Yellow', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1558981359-219d6364c9c8?auto=format&fit=crop&w=2400&q=90' },
+      { name: 'Gloss Deep Onyx', hex: '#09090B', image: 'https://images.unsplash.com/photo-1558980394-a3099ed53abb?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 5,
     emiStartingPerMonth: 155,
@@ -305,8 +305,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 26,
     sku: 'BEEGO-AER-GLD06',
     images: [
-      '/src/assets/images/beego_urban_pulse_1787448194163.jpg',
-      'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1400&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1621359721014-805d82648960?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558981285-6f0c94958bb6?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Executive EV',
     isFeatured: false,
@@ -332,8 +333,8 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: '6.0" Full Color Smart Dashboard with Weather Radar'
     },
     colors: [
-      { name: 'Pure Alabaster White', hex: '#FFFFFF', image: '/src/assets/images/beego_urban_pulse_1787448194163.jpg' },
-      { name: 'Beego Electric Gold', hex: '#FFD100', image: '/src/assets/images/beego_urban_pulse_1787448194163.jpg' }
+      { name: 'Pure Alabaster White', hex: '#FFFFFF', image: 'https://images.unsplash.com/photo-1621359721014-805d82648960?auto=format&fit=crop&w=2400&q=90' },
+      { name: 'Beego Electric Gold', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 3,
     emiStartingPerMonth: 79,
@@ -350,8 +351,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 5,
     sku: 'BEEGO-PHT-STL07',
     images: [
-      '/src/assets/images/beego_hero_bike_1787448167882.jpg',
-      '/src/assets/images/beego_apex_gt_1787448181694.jpg'
+      'https://images.unsplash.com/photo-1615172282427-9a57ef2d142e?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558980664-2cd663cf8dde?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558981820-22c608770d10?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Limited to 50 Units',
     isFeatured: true,
@@ -377,8 +379,8 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: '8.0" Anti-Glare Track Telemetry Console'
     },
     colors: [
-      { name: 'Forged Carbon & Electric Yellow', hex: '#FFD100', image: '/src/assets/images/beego_hero_bike_1787448167882.jpg' },
-      { name: 'Matte Stealth Shadow', hex: '#111827', image: '/src/assets/images/beego_apex_gt_1787448181694.jpg' }
+      { name: 'Forged Carbon & Electric Yellow', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1615172282427-9a57ef2d142e?auto=format&fit=crop&w=2400&q=90' },
+      { name: 'Matte Stealth Shadow', hex: '#111827', image: 'https://images.unsplash.com/photo-1558980664-2cd663cf8dde?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 5,
     emiStartingPerMonth: 239,
@@ -395,8 +397,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 16,
     sku: 'BEEGO-NMD-EXP08',
     images: [
-      'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1400&auto=format&fit=crop',
-      '/src/assets/images/beego_apex_gt_1787448181694.jpg'
+      '/src/assets/images/beego_adventure_ev_1787452004733.jpg',
+      'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558981420-bf9d82136e09?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'All-Terrain EV',
     isFeatured: false,
@@ -422,8 +425,8 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: '5.5" High-Contrast Sunlight Readable Outdoor Display'
     },
     colors: [
-      { name: 'Safari Yellow & Olive Black', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1400&auto=format&fit=crop' },
-      { name: 'Desert Dune Silver', hex: '#E5E7EB', image: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1400&auto=format&fit=crop' }
+      { name: 'Safari Yellow & Olive Black', hex: '#FFD100', image: '/src/assets/images/beego_adventure_ev_1787452004733.jpg' },
+      { name: 'Desert Dune Silver', hex: '#E5E7EB', image: 'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 4,
     emiStartingPerMonth: 119,
@@ -443,7 +446,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     sku: 'BEEGO-BAT-PM24',
     images: [
       '/src/assets/images/beego_battery_swap_1787448205748.jpg',
-      'https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1400&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Best Seller',
     isFeatured: true,
@@ -470,8 +474,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 60,
     sku: 'BEEGO-CHG-GAN33',
     images: [
-      '/src/assets/images/beego_battery_swap_1787448205748.jpg',
-      'https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1400&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Essential Gear',
     isFeatured: false,
@@ -499,8 +503,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 28,
     sku: 'BEEGO-HLM-CRB01',
     images: [
-      'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1400&auto=format&fit=crop',
-      '/src/assets/images/beego_hero_bike_1787448167882.jpg'
+      '/src/assets/images/beego_carbon_helmet_1787451973040.jpg',
+      'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Top Rated',
     isFeatured: true,
@@ -527,8 +531,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 35,
     sku: 'BEEGO-JKT-AER02',
     images: [
-      'https://images.unsplash.com/photo-1558980664-769d59546b3d?q=80&w=1400&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1400&auto=format&fit=crop'
+      '/src/assets/images/beego_armored_jacket_1787451990242.jpg',
+      'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Rider Safety',
     isFeatured: false,
@@ -554,7 +558,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 80,
     sku: 'BEEGO-GLV-GPH03',
     images: [
-      'https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1400&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1584905066893-7d5c142ba4e1?auto=format&fit=crop&w=2400&q=90',
+      'https://images.unsplash.com/photo-1608248597358-15492d5257dc?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Popular',
     isFeatured: false,
@@ -582,7 +587,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 120,
     sku: 'BEEGO-MNT-MAG15',
     images: [
-      '/src/assets/images/beego_battery_swap_1787448205748.jpg'
+      'https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Must Have',
     isFeatured: false,
@@ -608,7 +613,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 50,
     sku: 'BEEGO-LCK-SNT12',
     images: [
-      '/src/assets/images/beego_apex_gt_1787448181694.jpg'
+      'https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Security Pick',
     isFeatured: false,
@@ -640,7 +645,7 @@ export const INITIAL_ARTICLES: Article[] = [
     },
     date: 'August 18, 2026',
     category: 'Innovation & Tech',
-    coverImage: '/src/assets/images/beego_battery_swap_1787448205748.jpg',
+    coverImage: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2400&q=90',
     tags: ['Batteries', 'Engineering', 'Range', 'Innovation']
   },
   {
@@ -657,7 +662,7 @@ export const INITIAL_ARTICLES: Article[] = [
     },
     date: 'August 10, 2026',
     category: 'Riding Dynamics',
-    coverImage: '/src/assets/images/beego_hero_bike_1787448167882.jpg',
+    coverImage: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=2400&q=90',
     tags: ['Performance', 'Torque', 'Superbike', 'Track']
   },
   {
@@ -674,7 +679,7 @@ export const INITIAL_ARTICLES: Article[] = [
     },
     date: 'July 29, 2026',
     category: 'Economics & Savings',
-    coverImage: '/src/assets/images/beego_urban_pulse_1787448194163.jpg',
+    coverImage: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=2400&q=90',
     tags: ['Economy', 'Commuting', 'Urban Mobility', 'Cost Savings']
   },
   {
@@ -691,7 +696,7 @@ export const INITIAL_ARTICLES: Article[] = [
     },
     date: 'July 14, 2026',
     category: 'Safety & Training',
-    coverImage: '/src/assets/images/beego_apex_gt_1787448181694.jpg',
+    coverImage: '/src/assets/images/beego_carbon_helmet_1787451973040.jpg',
     tags: ['Safety', 'Riding Tips', 'Helmets', 'Gear']
   }
 ];
@@ -710,6 +715,7 @@ export const INITIAL_DEALERSHIPS: Dealership[] = [
     hasFastCharger: true,
     hasTestRideBay: true,
     availableModels: ['Beego Hyperion R', 'Beego Apex GT', 'Beego Urban Pulse Neo', 'Beego CyberStrider'],
+    image: '/src/assets/images/beego_flagship_hub_1787452027671.jpg',
     coordinates: { lat: 23.7925, lng: 90.4078 }
   },
   {
@@ -725,6 +731,7 @@ export const INITIAL_DEALERSHIPS: Dealership[] = [
     hasFastCharger: true,
     hasTestRideBay: true,
     availableModels: ['Beego Apex GT', 'Beego Urban Pulse Neo', 'Beego AeroGlide S'],
+    image: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=85',
     coordinates: { lat: 22.3275, lng: 91.8123 }
   },
   {
@@ -740,6 +747,7 @@ export const INITIAL_DEALERSHIPS: Dealership[] = [
     hasFastCharger: true,
     hasTestRideBay: true,
     availableModels: ['Beego Urban Pulse Neo', 'Beego CyberStrider', 'Beego VoltCruiser X'],
+    image: 'https://images.unsplash.com/photo-1508873696983-2df5293cb32b?auto=format&fit=crop&w=1200&q=85',
     coordinates: { lat: 24.8949, lng: 91.8687 }
   },
   {
@@ -755,6 +763,7 @@ export const INITIAL_DEALERSHIPS: Dealership[] = [
     hasFastCharger: true,
     hasTestRideBay: true,
     availableModels: ['Beego Hyperion R', 'Beego Phantom Stealth', 'Beego Apex GT', 'Beego Nomad Explorer'],
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85',
     coordinates: { lat: 37.4419, lng: -122.143 }
   },
   {
@@ -770,6 +779,7 @@ export const INITIAL_DEALERSHIPS: Dealership[] = [
     hasFastCharger: true,
     hasTestRideBay: true,
     availableModels: ['Beego Hyperion R', 'Beego Urban Pulse Neo', 'Beego Apex GT'],
+    image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=85',
     coordinates: { lat: 51.5098, lng: -0.1448 }
   },
   {
@@ -785,6 +795,7 @@ export const INITIAL_DEALERSHIPS: Dealership[] = [
     hasFastCharger: true,
     hasTestRideBay: true,
     availableModels: ['Beego Hyperion R', 'Beego Phantom Stealth', 'Beego VoltCruiser X'],
+    image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=85',
     coordinates: { lat: 25.0772, lng: 55.1396 }
   }
 ];

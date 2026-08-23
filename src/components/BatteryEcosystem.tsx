@@ -20,6 +20,24 @@ export const BatteryEcosystem: React.FC = () => {
   const batteryProduct =
     products.find((p) => p.category === 'battery') || products[0];
 
+  const tabMedia = {
+    swap: {
+      image: '/src/assets/images/beego_battery_swap_1787448205748.jpg',
+      title: 'PowerMesh™ Swap Pod Station',
+      subtitle: 'Automated 60-Second Turnaround • 150+ Urban Pods',
+    },
+    solidstate: {
+      image: 'https://images.unsplash.com/photo-1558441719-8b489c63f7d1?auto=format&fit=crop&w=1600&q=85',
+      title: 'Silicon-Anode Solid-State Cell',
+      subtitle: '3,000+ Cycles • IP68 Sealed Monobloc • Extreme Temp Safe',
+    },
+    gan: {
+      image: 'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1600&q=85',
+      title: 'GaN 3.3 kW UltraFast Home Wallbox',
+      subtitle: '0-100% in 90 Mins • Domestic 220V/110V • Silent Cooling',
+    },
+  };
+
   return (
     <section id="powermesh-tech" className="py-24 bg-gradient-to-b from-black via-zinc-950 to-[#0B0B0C] text-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -77,13 +95,20 @@ export const BatteryEcosystem: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Media Canvas */}
           <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-zinc-900 border border-white/10 relative h-[380px] sm:h-[480px] shadow-2xl group">
-            <img
-              src="/src/assets/images/beego_battery_swap_1787448205748.jpg"
-              alt="Beego PowerMesh Battery Technology"
-              referrerPolicy="no-referrer"
-              className="w-full h-full object-cover object-center brightness-95 group-hover:scale-105 transition-transform duration-700"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
+            <AnimatePresence mode="wait">
+              <motion.img
+                key={activeTab}
+                initial={{ opacity: 0, scale: 1.05 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.4 }}
+                src={tabMedia[activeTab].image}
+                alt={tabMedia[activeTab].title}
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-cover object-center brightness-95"
+              />
+            </AnimatePresence>
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
 
             {/* Glowing Tech Overlay Badge */}
             <div className="absolute bottom-6 left-6 right-6 flex items-center justify-between glass-dark p-4 rounded-2xl border border-white/15">
@@ -93,10 +118,10 @@ export const BatteryEcosystem: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="text-sm font-extrabold text-white">
-                    PowerMesh™ Solid Cell Module
+                    {tabMedia[activeTab].title}
                   </h4>
                   <span className="text-xs text-zinc-400">
-                    2.4 kWh Modular • 11.2 kg Ultra-Portable
+                    {tabMedia[activeTab].subtitle}
                   </span>
                 </div>
               </div>

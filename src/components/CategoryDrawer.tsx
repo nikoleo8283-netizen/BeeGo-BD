@@ -45,6 +45,7 @@ export interface MainCategoryItem {
   accentColor: string;
   tagline: string;
   highlightBadge: string;
+  bannerImage?: string;
   subcategories: CategorySubItem[];
   featuredProductId?: string;
 }
@@ -58,6 +59,7 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#FFD100',
     highlightBadge: '210 km/h Peak',
     tagline: 'Liquid-cooled axial flux superbikes with track launch control',
+    bannerImage: '/src/assets/images/beego_hero_bike_1787448167882.jpg',
     featuredProductId: 'prod-hyperion-r',
     subcategories: [
       {
@@ -88,6 +90,7 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#F59E0B',
     highlightBadge: 'Raw Torque',
     tagline: 'Aggressive naked street bikes built for instantaneous torque',
+    bannerImage: '/src/assets/images/beego_apex_gt_1787448181694.jpg',
     featuredProductId: 'prod-apex-gt',
     subcategories: [
       {
@@ -100,13 +103,13 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
         metric: '180 km Range',
       },
       {
-        name: 'Volt Cruiser Ergonomic Touring',
-        tagline: 'Comfort GT upright geometry with 7.2" OLED GPS',
+        name: 'Nomad Dual-Sport Enduro',
+        tagline: '220mm long-travel suspension & IP67 waterproof sealed motor',
         icon: Compass,
-        badge: 'Comfort Touring',
-        targetCategory: 'commuter',
-        targetProductId: 'prod-volt-cruiser',
-        metric: '160 km Range',
+        badge: 'Adventure',
+        targetCategory: 'sport',
+        targetProductId: 'prod-nomad-explorer',
+        metric: '175 km Range',
       },
     ],
   },
@@ -118,25 +121,26 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#10B981',
     highlightBadge: 'BeegoOS 4G',
     tagline: 'Connected electric urban mobility for metropolitan commutes',
+    bannerImage: '/src/assets/images/beego_urban_pulse_1787448194163.jpg',
     featuredProductId: 'prod-urban-pulse',
     subcategories: [
       {
         name: 'Urban Pulse Neo Maxi-Scooter',
-        tagline: 'Dual removable swappable packs • 90 km/h speed',
+        tagline: 'Dual removable swappable packs • 95 km/h speed',
         icon: Cpu,
         badge: 'Smart EV',
         targetCategory: 'scooter',
         targetProductId: 'prod-urban-pulse',
-        metric: '120 km City Range',
+        metric: '140 km City Range',
       },
       {
-        name: 'Eco Urban Fleet & Commuters',
-        tagline: 'Stepless regen throttle & anti-theft smart geofencing',
+        name: 'AeroGlide S Executive Cruiser',
+        tagline: 'Highway stability with 34L illuminated trunk & HD dashcam',
         icon: BatteryCharging,
-        badge: 'Zero Emission',
+        badge: 'Executive',
         targetCategory: 'scooter',
-        targetProductId: 'prod-urban-pulse',
-        metric: 'Under 1 hr Swap',
+        targetProductId: 'prod-aeroglide-s',
+        metric: '150 km Range',
       },
     ],
   },
@@ -148,15 +152,16 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#3B82F6',
     highlightBadge: '60s Swappable',
     tagline: 'Solid-state high density swappable battery modules & chargers',
-    featuredProductId: 'prod-powermesh-battery',
+    bannerImage: '/src/assets/images/beego_battery_swap_1787448205748.jpg',
+    featuredProductId: 'prod-powermesh-battery-pack',
     subcategories: [
       {
         name: 'Solid-State Battery Swap Pods',
-        tagline: '4.8 kWh & 8.2 kWh universal quick-latch packs',
+        tagline: '2.4 kWh & 8.2 kWh universal quick-latch packs',
         icon: Radio,
         badge: 'Solid-State',
         targetCategory: 'battery',
-        targetProductId: 'prod-powermesh-battery',
+        targetProductId: 'prod-powermesh-battery-pack',
         metric: '3,000+ Cycles',
       },
       {
@@ -165,7 +170,7 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
         icon: Zap,
         badge: 'GaN Tech',
         targetCategory: 'battery',
-        targetProductId: 'prod-gan-fast-charger',
+        targetProductId: 'prod-gan-ultra-fast-charger',
         metric: '3.3 kW Output',
       },
     ],
@@ -178,55 +183,57 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#8B5CF6',
     highlightBadge: 'ECE 22.06 & CE-2',
     tagline: 'Aerospace carbon fiber helmets with heads-up displays & armor',
-    featuredProductId: 'prod-carbon-helmet',
+    bannerImage: '/src/assets/images/beego_carbon_helmet_1787451973040.jpg',
+    featuredProductId: 'prod-carbon-smart-helmet',
     subcategories: [
       {
         name: 'Aero-Carbon Smart HUD Helmets',
-        tagline: 'Integrated HUD optic visor & Bluetooth 5.3 mesh intercom',
+        tagline: 'Integrated HUD optic visor & Bluetooth 5.3 mesh audio',
         icon: Eye,
         badge: 'HUD Optical',
         targetCategory: 'gear',
-        targetProductId: 'prod-carbon-helmet',
+        targetProductId: 'prod-carbon-smart-helmet',
         metric: '1,280g Ultra-Light',
       },
       {
         name: 'CE Level-2 Armored Kevlar Apparel',
-        tagline: 'D3O impact protection jackets with waterproof membranes',
+        tagline: 'D3O impact protection jackets with breathable mesh',
         icon: Shield,
         badge: 'CE Level-2',
         targetCategory: 'gear',
-        targetProductId: 'prod-armored-jacket',
-        metric: 'Abrasion Grade AAA',
+        targetProductId: 'prod-kevlar-armored-jacket',
+        metric: 'Abrasion AAA',
       },
     ],
   },
   {
     id: 'cat-parts',
-    title: 'Genuine Performance Parts',
+    title: 'Genuine Parts & Accessories',
     categoryKey: 'parts',
     icon: Wrench,
     accentColor: '#EC4899',
-    highlightBadge: 'OEM Dyno Tuned',
-    tagline: 'Track-tested Brembo braking packages, suspension & firmware',
-    featuredProductId: 'prod-brembo-caliper-kit',
+    highlightBadge: 'OEM Certified',
+    tagline: 'Heavy-duty security locks, Qi magnetic phone mounts & upgrades',
+    bannerImage: 'https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?auto=format&fit=crop&w=1200&q=85',
+    featuredProductId: 'prod-smart-gps-disc-lock',
     subcategories: [
       {
-        name: 'Brembo Racing Monobloc Kits',
-        tagline: 'Quad-piston radial calipers & floating ventilated discs',
+        name: 'MagLock™ 15W Qi Handlebar Mounts',
+        tagline: 'CNC aluminum with silicone vibration isolator damper',
         icon: Disc,
-        badge: 'Track-Ready',
+        badge: '15W Wireless',
         targetCategory: 'parts',
-        targetProductId: 'prod-brembo-caliper-kit',
-        metric: 'High Heat Alloy',
+        targetProductId: 'prod-magnetic-qi-mount',
+        metric: 'CNC 6061 Alloy',
       },
       {
-        name: 'HyperBoost Performance Modules',
-        tagline: 'OTA ECU flash upgrade unlocking +15% launch torque',
+        name: 'Sentinel GPS Smart Disc Alarm Lock',
+        tagline: '14mm carbide pin with 120dB siren & 4G cellular GPS',
         icon: Cpu,
-        badge: 'Software Dyno',
+        badge: '120dB Alarm',
         targetCategory: 'parts',
-        targetProductId: 'prod-hyperboost-tuning-module',
-        metric: '+15% Peak Torque',
+        targetProductId: 'prod-smart-gps-disc-lock',
+        metric: '4G GPS Live',
       },
     ],
   },
@@ -390,27 +397,46 @@ export const CategoryDrawer: React.FC<CategoryDrawerProps> = ({ isOpen, onClose 
                 {/* Active Category Details & Subcategories */}
                 <div className="md:col-span-7 p-4 sm:p-6 bg-zinc-900/30 overflow-y-auto flex-1 flex flex-col justify-between space-y-5">
                   <div className="space-y-4">
-                    {/* Active Division Banner */}
-                    <div className="p-3.5 sm:p-4 rounded-2xl bg-zinc-950/80 border border-white/10 flex items-start justify-between gap-3">
-                      <div className="flex items-center gap-3">
-                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#FFD100]/10 text-[#FFD100] flex items-center justify-center font-bold shrink-0">
-                          {React.createElement(activeCategoryData.icon, { className: 'w-4 h-4 sm:w-5 sm:h-5' })}
+                    {/* Active Division Banner with 4K Image */}
+                    <div className="relative rounded-2xl overflow-hidden bg-zinc-950 border border-white/10 group">
+                      {activeCategoryData.bannerImage && (
+                        <div className="h-28 sm:h-32 w-full overflow-hidden relative">
+                          <img
+                            src={activeCategoryData.bannerImage}
+                            alt={activeCategoryData.title}
+                            referrerPolicy="no-referrer"
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-60"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/60 to-transparent" />
+                          <div className="absolute top-2.5 right-2.5">
+                            <span className="text-[10px] font-black uppercase text-[#FFD100] bg-black/80 backdrop-blur-md px-2.5 py-1 rounded-md border border-[#FFD100]/30 shadow">
+                              {activeCategoryData.highlightBadge}
+                            </span>
+                          </div>
                         </div>
-                        <div>
-                          <h4 className="text-xs sm:text-sm font-black text-white uppercase font-display">
-                            {activeCategoryData.title}
-                          </h4>
-                          <p className="text-[11px] sm:text-xs text-zinc-400 mt-0.5">{activeCategoryData.tagline}</p>
+                      )}
+                      
+                      <div className="p-3.5 sm:p-4 flex items-start justify-between gap-3 relative">
+                        <div className="flex items-center gap-3">
+                          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#FFD100] text-black flex items-center justify-center font-bold shrink-0 shadow-md">
+                            {React.createElement(activeCategoryData.icon, { className: 'w-4 h-4 sm:w-5 sm:h-5' })}
+                          </div>
+                          <div>
+                            <h4 className="text-xs sm:text-sm font-black text-white uppercase font-display">
+                              {activeCategoryData.title}
+                            </h4>
+                            <p className="text-[11px] sm:text-xs text-zinc-300 mt-0.5">{activeCategoryData.tagline}</p>
+                          </div>
                         </div>
-                      </div>
 
-                      <button
-                        onClick={() => handleMainCatClick(activeCategoryData)}
-                        className="text-[11px] sm:text-xs font-bold text-[#FFD100] hover:underline flex items-center gap-1 shrink-0 mt-1"
-                      >
-                        <span>View All</span>
-                        <ArrowRight className="w-3 h-3" />
-                      </button>
+                        <button
+                          onClick={() => handleMainCatClick(activeCategoryData)}
+                          className="text-[11px] sm:text-xs font-bold text-[#FFD100] hover:underline flex items-center gap-1 shrink-0 mt-1"
+                        >
+                          <span>View All</span>
+                          <ArrowRight className="w-3 h-3" />
+                        </button>
+                      </div>
                     </div>
 
                     {/* Subcategories */}

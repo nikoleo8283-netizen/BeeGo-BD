@@ -96,6 +96,7 @@ export interface Dealership {
   hasFastCharger: boolean;
   hasTestRideBay: boolean;
   availableModels: string[];
+  image?: string;
   coordinates: {
     lat: number;
     lng: number;
