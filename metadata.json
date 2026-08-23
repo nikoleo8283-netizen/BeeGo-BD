@@ -1,0 +1,6 @@
+{
+  "name": "Beego Electric Vehicles",
+  "description": "Ultra-premium electric motorcycle and scooter brand e-commerce platform with full CMS, interactive customizer, range calculator, test ride booking, and accessories shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
