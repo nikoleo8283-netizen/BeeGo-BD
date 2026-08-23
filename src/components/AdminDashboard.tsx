@@ -27,6 +27,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const AdminDashboard: React.FC = () => {
   const {
@@ -91,7 +92,7 @@ export const AdminDashboard: React.FC = () => {
       price: 2999,
       currency: 'USD',
       description: 'Ultra-refined high-performance electric vehicle.',
-      images: ['/src/assets/images/beego_hero_bike_1787448167882.jpg'],
+      images: ['/images/beego_hero_bike_1787448167882.jpg'],
       specs: {
         rangeKm: 180,
         topSpeedKmh: 140,
@@ -383,8 +384,10 @@ export const AdminDashboard: React.FC = () => {
                       >
                         <div className="flex items-center gap-3.5">
                           <img
-                            src={p.images[0]}
+                            src={getSafeImageUrl(p.images[0])}
                             alt={p.name}
+                            referrerPolicy="no-referrer"
+                            onError={handleImageError}
                             className="w-12 h-12 rounded-xl object-cover bg-zinc-950 flex-shrink-0"
                           />
                           <div>

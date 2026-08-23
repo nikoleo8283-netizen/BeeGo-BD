@@ -16,6 +16,7 @@ import {
   Package,
 } from 'lucide-react';
 import { motion } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const ProductDetailModal: React.FC = () => {
   const {
@@ -78,9 +79,10 @@ export const ProductDetailModal: React.FC = () => {
               {/* Main Active Image */}
               <div className="relative h-72 sm:h-96 w-full rounded-2xl bg-zinc-900 overflow-hidden border border-white/10 flex items-center justify-center">
                 <img
-                  src={product.images[selectedImgIdx] || product.images[0]}
+                  src={getSafeImageUrl(product.images[selectedImgIdx] || product.images[0])}
                   alt={product.name}
                   referrerPolicy="no-referrer"
+                  onError={handleImageError}
                   className="w-full h-full object-cover"
                 />
 
@@ -105,9 +107,10 @@ export const ProductDetailModal: React.FC = () => {
                       }`}
                     >
                       <img
-                        src={img}
+                        src={getSafeImageUrl(img)}
                         alt=""
                         referrerPolicy="no-referrer"
+                        onError={handleImageError}
                         className="w-full h-full object-cover"
                       />
                     </button>

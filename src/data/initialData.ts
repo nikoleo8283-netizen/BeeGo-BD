@@ -7,7 +7,7 @@ export const INITIAL_HERO_SLIDES: HeroSlide[] = [
     subtitle: 'Pure Electric Superbike. 210 KM/H. Zero Compromise.',
     badge: 'Limited Launch Edition',
     promoNote: '⚡ Up to 15% off on first 100 pre-orders + Free Carbon Helmet',
-    image: '/src/assets/images/beego_hero_bike_1787448167882.jpg',
+    image: '/images/beego_hero_bike_1787448167882.jpg',
     ctaText: 'Explore Hyperion R',
     ctaLink: 'superbike',
     secondaryCtaText: 'Book VIP Test Ride',
@@ -20,7 +20,7 @@ export const INITIAL_HERO_SLIDES: HeroSlide[] = [
     subtitle: 'Street Precision Meets Instant Electric Torque. 180 KM Range.',
     badge: 'Flagship Performance',
     promoNote: '🔋 Complimentary 5-Year Solid-State Battery Warranty & 0% EMI',
-    image: '/src/assets/images/beego_apex_gt_1787448181694.jpg',
+    image: '/images/beego_apex_gt_1787448181694.jpg',
     ctaText: 'Configure Yours',
     ctaLink: 'sport',
     secondaryCtaText: 'Compare Specs',
@@ -33,7 +33,7 @@ export const INITIAL_HERO_SLIDES: HeroSlide[] = [
     subtitle: 'The Smart EV Scooter Engineered for Modern Metropolis Commutes.',
     badge: 'Best City Commuter',
     promoNote: '🏙️ 120 KM City Range • Dual Removable Swappable Packs • Smart GPS OS',
-    image: '/src/assets/images/beego_urban_pulse_1787448194163.jpg',
+    image: '/images/beego_urban_pulse_1787448194163.jpg',
     ctaText: 'Discover Urban Pulse',
     ctaLink: 'scooter',
     secondaryCtaText: 'Find Nearest Hub',
@@ -46,7 +46,7 @@ export const INITIAL_HERO_SLIDES: HeroSlide[] = [
     subtitle: '60-Second Battery Swapping & GaN UltraFast Charging Infrastructure.',
     badge: 'Next-Gen Energy Tech',
     promoNote: '🔄 Never Wait to Charge: Swap & Go across 150+ Beego Power Stations',
-    image: '/src/assets/images/beego_battery_swap_1787448205748.jpg',
+    image: '/images/beego_battery_swap_1787448205748.jpg',
     ctaText: 'Explore Battery Tech',
     ctaLink: 'battery',
     secondaryCtaText: 'Calculate Savings',
@@ -68,7 +68,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 14,
     sku: 'BEEGO-HYP-R01',
     images: [
-      '/src/assets/images/beego_hero_bike_1787448167882.jpg',
+      '/images/beego_hero_bike_1787448167882.jpg',
       'https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=2400&q=90',
       'https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=2400&q=90',
     ],
@@ -98,7 +98,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: '7.2" Full Color OLED with Turn-by-Turn GPS & 4G'
     },
     colors: [
-      { name: 'Cyber Electric Gold', hex: '#FFD100', image: '/src/assets/images/beego_hero_bike_1787448167882.jpg' },
+      { name: 'Cyber Electric Gold', hex: '#FFD100', image: '/images/beego_hero_bike_1787448167882.jpg' },
       { name: 'Obsidian Matte Stealth', hex: '#18181B', image: 'https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=2400&q=90' },
       { name: 'Arctic Liquid Silver', hex: '#E4E4E7', image: 'https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=2400&q=90' }
     ],
@@ -117,7 +117,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 22,
     sku: 'BEEGO-APX-GT02',
     images: [
-      '/src/assets/images/beego_apex_gt_1787448181694.jpg',
+      '/images/beego_apex_gt_1787448181694.jpg',
       'https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=2400&q=90',
       'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=2400&q=90'
     ],
@@ -146,7 +146,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: '5.8" High-Nit TFT Display with Bluetooth Audio'
     },
     colors: [
-      { name: 'Vibrant Solar Yellow', hex: '#FFD100', image: '/src/assets/images/beego_apex_gt_1787448181694.jpg' },
+      { name: 'Vibrant Solar Yellow', hex: '#FFD100', image: '/images/beego_apex_gt_1787448181694.jpg' },
       { name: 'Graphite Carbon', hex: '#27272A', image: 'https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=2400&q=90' },
       { name: 'Glacier Pure White', hex: '#F4F4F5', image: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=2400&q=90' }
     ],
@@ -165,7 +165,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 35,
     sku: 'BEEGO-URB-PLS03',
     images: [
-      '/src/assets/images/beego_urban_pulse_1787448194163.jpg',
+      '/images/beego_urban_pulse_1787448194163.jpg',
       'https://images.unsplash.com/photo-1597687210367-a4915552d890?auto=format&fit=crop&w=2400&q=90',
       'https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=2400&q=90'
     ],
@@ -194,7 +194,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: '5.0" Anti-Glare Beego TouchOS with Navigation'
     },
     colors: [
-      { name: 'Pearl White & Solar Gold', hex: '#FFFFFF', image: '/src/assets/images/beego_urban_pulse_1787448194163.jpg' },
+      { name: 'Pearl White & Solar Gold', hex: '#FFFFFF', image: '/images/beego_urban_pulse_1787448194163.jpg' },
       { name: 'Cyber Electric Yellow', hex: '#FFD100', image: 'https://images.unsplash.com/photo-1597687210367-a4915552d890?auto=format&fit=crop&w=2400&q=90' },
       { name: 'Midnight Charcoal', hex: '#1E293B', image: 'https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=2400&q=90' }
     ],
@@ -397,7 +397,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 16,
     sku: 'BEEGO-NMD-EXP08',
     images: [
-      '/src/assets/images/beego_adventure_ev_1787452004733.jpg',
+      '/images/beego_adventure_ev_1787452004733.jpg',
       'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=2400&q=90',
       'https://images.unsplash.com/photo-1558981420-bf9d82136e09?auto=format&fit=crop&w=2400&q=90'
     ],
@@ -425,7 +425,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       smartDisplay: '5.5" High-Contrast Sunlight Readable Outdoor Display'
     },
     colors: [
-      { name: 'Safari Yellow & Olive Black', hex: '#FFD100', image: '/src/assets/images/beego_adventure_ev_1787452004733.jpg' },
+      { name: 'Safari Yellow & Olive Black', hex: '#FFD100', image: '/images/beego_adventure_ev_1787452004733.jpg' },
       { name: 'Desert Dune Silver', hex: '#E5E7EB', image: 'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=2400&q=90' }
     ],
     warrantyYears: 4,
@@ -445,7 +445,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 45,
     sku: 'BEEGO-BAT-PM24',
     images: [
-      '/src/assets/images/beego_battery_swap_1787448205748.jpg',
+      '/images/beego_battery_swap_1787448205748.jpg',
       'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=2400&q=90',
       'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=2400&q=90'
     ],
@@ -503,7 +503,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 28,
     sku: 'BEEGO-HLM-CRB01',
     images: [
-      '/src/assets/images/beego_carbon_helmet_1787451973040.jpg',
+      '/images/beego_carbon_helmet_1787451973040.jpg',
       'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Top Rated',
@@ -531,7 +531,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     stock: 35,
     sku: 'BEEGO-JKT-AER02',
     images: [
-      '/src/assets/images/beego_armored_jacket_1787451990242.jpg',
+      '/images/beego_armored_jacket_1787451990242.jpg',
       'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=2400&q=90'
     ],
     badge: 'Rider Safety',
@@ -696,7 +696,7 @@ export const INITIAL_ARTICLES: Article[] = [
     },
     date: 'July 14, 2026',
     category: 'Safety & Training',
-    coverImage: '/src/assets/images/beego_carbon_helmet_1787451973040.jpg',
+    coverImage: '/images/beego_carbon_helmet_1787451973040.jpg',
     tags: ['Safety', 'Riding Tips', 'Helmets', 'Gear']
   }
 ];
@@ -715,7 +715,7 @@ export const INITIAL_DEALERSHIPS: Dealership[] = [
     hasFastCharger: true,
     hasTestRideBay: true,
     availableModels: ['Beego Hyperion R', 'Beego Apex GT', 'Beego Urban Pulse Neo', 'Beego CyberStrider'],
-    image: '/src/assets/images/beego_flagship_hub_1787452027671.jpg',
+    image: '/images/beego_flagship_hub_1787452027671.jpg',
     coordinates: { lat: 23.7925, lng: 90.4078 }
   },
   {

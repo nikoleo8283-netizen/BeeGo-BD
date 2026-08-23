@@ -13,6 +13,7 @@ import {
   Eye,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const FeaturedRange: React.FC = () => {
   const {
@@ -111,9 +112,10 @@ export const FeaturedRange: React.FC = () => {
                   {/* Top Image Preview Card */}
                   <div className="relative h-64 sm:h-72 w-full bg-zinc-950 overflow-hidden cursor-pointer">
                     <img
-                      src={displayImage}
+                      src={getSafeImageUrl(displayImage)}
                       alt={product.name}
                       referrerPolicy="no-referrer"
+                      onError={handleImageError}
                       onClick={() => setSelectedProductForModal(product)}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                     />

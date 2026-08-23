@@ -9,6 +9,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const WishlistDrawer: React.FC = () => {
   const {
@@ -93,9 +94,10 @@ export const WishlistDrawer: React.FC = () => {
                     className="w-20 h-20 rounded-xl bg-zinc-900 overflow-hidden flex-shrink-0 border border-white/10 cursor-pointer"
                   >
                     <img
-                      src={p.images[0]}
+                      src={getSafeImageUrl(p.images[0])}
                       alt={p.name}
                       referrerPolicy="no-referrer"
+                      onError={handleImageError}
                       className="w-full h-full object-cover"
                     />
                   </div>

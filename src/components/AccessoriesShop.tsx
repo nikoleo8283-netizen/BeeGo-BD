@@ -11,6 +11,7 @@ import {
   Eye,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const AccessoriesShop: React.FC = () => {
   const {
@@ -92,9 +93,10 @@ export const AccessoriesShop: React.FC = () => {
                     className="relative h-52 bg-zinc-950 overflow-hidden cursor-pointer flex items-center justify-center p-4"
                   >
                     <img
-                      src={item.images[0]}
+                      src={getSafeImageUrl(item.images[0])}
                       alt={item.name}
                       referrerPolicy="no-referrer"
+                      onError={handleImageError}
                       className="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-300"
                     />
 

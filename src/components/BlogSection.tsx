@@ -2,6 +2,7 @@ import React from 'react';
 import { useStore } from '../context/StoreContext';
 import { Article } from '../types';
 import { BookOpen, Clock, ArrowRight, Sparkles } from 'lucide-react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const BlogSection: React.FC = () => {
   const { articles, setSelectedArticleForModal } = useStore();
@@ -37,9 +38,10 @@ export const BlogSection: React.FC = () => {
                 {/* Cover Image */}
                 <div className="relative h-48 bg-zinc-950 overflow-hidden">
                   <img
-                    src={art.coverImage}
+                    src={getSafeImageUrl(art.coverImage)}
                     alt={art.title}
                     referrerPolicy="no-referrer"
+                    onError={handleImageError}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-3 left-3 bg-black/70 backdrop-blur-md text-[#FFD100] text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md border border-white/10">

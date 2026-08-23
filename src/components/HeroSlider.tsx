@@ -2,6 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { useStore } from '../context/StoreContext';
 import { ChevronLeft, ChevronRight, Zap, ArrowRight, ShieldCheck, BatteryCharging, Sparkles, Gauge } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const HeroSlider: React.FC = () => {
   const {
@@ -87,9 +88,10 @@ export const HeroSlider: React.FC = () => {
           className="absolute inset-0 z-0"
         >
           <img
-            src={currentSlide.image}
+            src={getSafeImageUrl(currentSlide.image)}
             alt={currentSlide.title}
             referrerPolicy="no-referrer"
+            onError={handleImageError}
             className="w-full h-full object-cover object-center brightness-[0.75] contrast-[1.05]"
           />
           {/* Gradient overlays for cinematic contrast */}

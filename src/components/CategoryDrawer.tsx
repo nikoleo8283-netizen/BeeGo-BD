@@ -26,6 +26,7 @@ import {
   Sliders,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export interface CategorySubItem {
   name: string;
@@ -59,7 +60,7 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#FFD100',
     highlightBadge: '210 km/h Peak',
     tagline: 'Liquid-cooled axial flux superbikes with track launch control',
-    bannerImage: '/src/assets/images/beego_hero_bike_1787448167882.jpg',
+    bannerImage: '/images/beego_hero_bike_1787448167882.jpg',
     featuredProductId: 'prod-hyperion-r',
     subcategories: [
       {
@@ -90,7 +91,7 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#F59E0B',
     highlightBadge: 'Raw Torque',
     tagline: 'Aggressive naked street bikes built for instantaneous torque',
-    bannerImage: '/src/assets/images/beego_apex_gt_1787448181694.jpg',
+    bannerImage: '/images/beego_apex_gt_1787448181694.jpg',
     featuredProductId: 'prod-apex-gt',
     subcategories: [
       {
@@ -121,7 +122,7 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#10B981',
     highlightBadge: 'BeegoOS 4G',
     tagline: 'Connected electric urban mobility for metropolitan commutes',
-    bannerImage: '/src/assets/images/beego_urban_pulse_1787448194163.jpg',
+    bannerImage: '/images/beego_urban_pulse_1787448194163.jpg',
     featuredProductId: 'prod-urban-pulse',
     subcategories: [
       {
@@ -152,7 +153,7 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#3B82F6',
     highlightBadge: '60s Swappable',
     tagline: 'Solid-state high density swappable battery modules & chargers',
-    bannerImage: '/src/assets/images/beego_battery_swap_1787448205748.jpg',
+    bannerImage: '/images/beego_battery_swap_1787448205748.jpg',
     featuredProductId: 'prod-powermesh-battery-pack',
     subcategories: [
       {
@@ -183,7 +184,7 @@ export const CATEGORY_CATALOG: MainCategoryItem[] = [
     accentColor: '#8B5CF6',
     highlightBadge: 'ECE 22.06 & CE-2',
     tagline: 'Aerospace carbon fiber helmets with heads-up displays & armor',
-    bannerImage: '/src/assets/images/beego_carbon_helmet_1787451973040.jpg',
+    bannerImage: '/images/beego_carbon_helmet_1787451973040.jpg',
     featuredProductId: 'prod-carbon-smart-helmet',
     subcategories: [
       {
@@ -402,9 +403,10 @@ export const CategoryDrawer: React.FC<CategoryDrawerProps> = ({ isOpen, onClose 
                       {activeCategoryData.bannerImage && (
                         <div className="h-28 sm:h-32 w-full overflow-hidden relative">
                           <img
-                            src={activeCategoryData.bannerImage}
+                            src={getSafeImageUrl(activeCategoryData.bannerImage)}
                             alt={activeCategoryData.title}
                             referrerPolicy="no-referrer"
+                            onError={handleImageError}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-60"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/60 to-transparent" />

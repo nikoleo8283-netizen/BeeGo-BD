@@ -2,6 +2,7 @@ import React from 'react';
 import { useStore } from '../context/StoreContext';
 import { X, Clock, BookOpen, Share2, Sparkles, User } from 'lucide-react';
 import { motion } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const ArticleModal: React.FC = () => {
   const { selectedArticleForModal, setSelectedArticleForModal, addToast } = useStore();
@@ -77,9 +78,10 @@ export const ArticleModal: React.FC = () => {
           {/* Cover Hero */}
           <div className="w-full h-64 sm:h-80 rounded-2xl overflow-hidden bg-zinc-900 border border-white/10">
             <img
-              src={article.coverImage}
+              src={getSafeImageUrl(article.coverImage)}
               alt={article.title}
               referrerPolicy="no-referrer"
+              onError={handleImageError}
               className="w-full h-full object-cover"
             />
           </div>

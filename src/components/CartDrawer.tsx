@@ -13,6 +13,7 @@ import {
   Gift,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const CartDrawer: React.FC = () => {
   const {
@@ -139,9 +140,10 @@ export const CartDrawer: React.FC = () => {
                     {/* Item Image */}
                     <div className="w-20 h-20 rounded-xl bg-zinc-900 overflow-hidden flex-shrink-0 border border-white/10">
                       <img
-                        src={item.product.images[0]}
+                        src={getSafeImageUrl(item.product.images[0])}
                         alt={item.product.name}
                         referrerPolicy="no-referrer"
+                        onError={handleImageError}
                         className="w-full h-full object-cover"
                       />
                     </div>

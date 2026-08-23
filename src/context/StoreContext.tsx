@@ -123,23 +123,43 @@ interface StoreContextType {
 const StoreContext = createContext<StoreContextType | undefined>(undefined);
 
 const STORAGE_KEYS = {
-  PRODUCTS: 'beego_products_v1',
-  HERO_SLIDES: 'beego_hero_slides_v1',
-  ARTICLES: 'beego_articles_v1',
-  ORDERS: 'beego_orders_v1',
-  TEST_RIDES: 'beego_test_rides_v1',
-  SETTINGS: 'beego_settings_v1',
-  CART: 'beego_cart_v1',
-  WISHLIST: 'beego_wishlist_v1',
-  CURRENCY: 'beego_currency_v1',
+  PRODUCTS: 'beego_products_v5',
+  HERO_SLIDES: 'beego_hero_slides_v5',
+  ARTICLES: 'beego_articles_v5',
+  ORDERS: 'beego_orders_v5',
+  TEST_RIDES: 'beego_test_rides_v5',
+  SETTINGS: 'beego_settings_v5',
+  CART: 'beego_cart_v5',
+  WISHLIST: 'beego_wishlist_v5',
+  CURRENCY: 'beego_currency_v5',
 };
+
+// Helper to sanitize any legacy /src/assets/ paths in cached data
+function sanitizeImage(url?: string): string {
+  if (!url) return 'https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80';
+  return url.replace('/src/assets/images/', '/images/');
+}
+
+function sanitizeProducts(prods: Product[]): Product[] {
+  return prods.map(p => ({
+    ...p,
+    images: (p.images || []).map(sanitizeImage),
+    colors: (p.colors || []).map(c => ({
+      ...c,
+      image: sanitizeImage(c.image),
+    })),
+  }));
+}
 
 export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   // Load state from local storage or defaults
   const [products, setProducts] = useState<Product[]>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEYS.PRODUCTS);
-      return saved ? JSON.parse(saved) : INITIAL_PRODUCTS;
+      if (saved) {
+        return sanitizeProducts(JSON.parse(saved));
+      }
+      return INITIAL_PRODUCTS;
     } catch {
       return INITIAL_PRODUCTS;
     }
@@ -148,7 +168,11 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [heroSlides, setHeroSlides] = useState<HeroSlide[]>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEYS.HERO_SLIDES);
-      return saved ? JSON.parse(saved) : INITIAL_HERO_SLIDES;
+      if (saved) {
+        const parsed: HeroSlide[] = JSON.parse(saved);
+        return parsed.map(s => ({ ...s, image: sanitizeImage(s.image) }));
+      }
+      return INITIAL_HERO_SLIDES;
     } catch {
       return INITIAL_HERO_SLIDES;
     }
@@ -157,7 +181,11 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [articles, setArticles] = useState<Article[]>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEYS.ARTICLES);
-      return saved ? JSON.parse(saved) : INITIAL_ARTICLES;
+      if (saved) {
+        const parsed: Article[] = JSON.parse(saved);
+        return parsed.map(a => ({ ...a, coverImage: sanitizeImage(a.coverImage) }));
+      }
+      return INITIAL_ARTICLES;
     } catch {
       return INITIAL_ARTICLES;
     }

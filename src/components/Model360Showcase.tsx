@@ -14,6 +14,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const Model360Showcase: React.FC = () => {
   const {
@@ -37,12 +38,12 @@ export const Model360Showcase: React.FC = () => {
     {
       name: 'Cyber Electric Gold',
       hex: '#FFD100',
-      image: '/src/assets/images/beego_hero_bike_1787448167882.jpg',
+      image: '/images/beego_hero_bike_1787448167882.jpg',
     },
     {
       name: 'Obsidian Matte Stealth',
       hex: '#18181B',
-      image: '/src/assets/images/beego_apex_gt_1787448181694.jpg',
+      image: '/images/beego_apex_gt_1787448181694.jpg',
     },
   ];
 
@@ -131,9 +132,10 @@ export const Model360Showcase: React.FC = () => {
             <AnimatePresence mode="wait">
               <motion.img
                 key={activeColorIndex}
-                src={colors[activeColorIndex]?.image || flagship?.images[0]}
+                src={getSafeImageUrl(colors[activeColorIndex]?.image || flagship?.images[0])}
                 alt={flagship?.name}
                 referrerPolicy="no-referrer"
+                onError={handleImageError}
                 initial={{ opacity: 0, scale: 0.96 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 1.02 }}

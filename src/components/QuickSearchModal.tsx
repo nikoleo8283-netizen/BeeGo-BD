@@ -10,6 +10,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { motion } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const QuickSearchModal: React.FC = () => {
   const {
@@ -148,8 +149,10 @@ export const QuickSearchModal: React.FC = () => {
                       >
                         <div className="flex items-center gap-3">
                           <img
-                            src={prod.images[0]}
+                            src={getSafeImageUrl(prod.images[0])}
                             alt={prod.name}
+                            referrerPolicy="no-referrer"
+                            onError={handleImageError}
                             className="w-12 h-12 object-cover rounded-xl bg-zinc-950 flex-shrink-0"
                           />
                           <div>

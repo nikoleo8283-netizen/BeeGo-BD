@@ -12,6 +12,7 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 import { motion } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const DealerLocatorModal: React.FC = () => {
   const { isDealerLocatorOpen, setIsDealerLocatorOpen, dealerships, setIsTestRideOpen } = useStore();
@@ -93,9 +94,10 @@ export const DealerLocatorModal: React.FC = () => {
               {d.image && (
                 <div className="relative h-36 w-full overflow-hidden bg-zinc-800">
                   <img
-                    src={d.image}
+                    src={getSafeImageUrl(d.image)}
                     alt={d.name}
                     referrerPolicy="no-referrer"
+                    onError={handleImageError}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent" />

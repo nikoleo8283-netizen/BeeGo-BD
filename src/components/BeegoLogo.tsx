@@ -26,7 +26,7 @@ export const BeegoLogo: React.FC<BeegoLogoProps> = ({
     return (
       <div className={`relative inline-flex items-center group ${className}`}>
         <img
-          src="/src/assets/images/beego_logo_emblem_1787448822157.jpg"
+          src="/images/beego_logo_emblem_1787448822157.jpg"
           alt="Beego Electric Mobility Logo"
           referrerPolicy="no-referrer"
           className="rounded-2xl object-contain shadow-lg border border-[#FFD100]/30 transition-transform duration-300 group-hover:scale-105"

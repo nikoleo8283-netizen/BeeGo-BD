@@ -12,6 +12,7 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const BatteryEcosystem: React.FC = () => {
   const { products, formatPrice, addToCart, setSelectedProductForModal } = useStore();
@@ -22,7 +23,7 @@ export const BatteryEcosystem: React.FC = () => {
 
   const tabMedia = {
     swap: {
-      image: '/src/assets/images/beego_battery_swap_1787448205748.jpg',
+      image: '/images/beego_battery_swap_1787448205748.jpg',
       title: 'PowerMesh™ Swap Pod Station',
       subtitle: 'Automated 60-Second Turnaround • 150+ Urban Pods',
     },
@@ -102,9 +103,10 @@ export const BatteryEcosystem: React.FC = () => {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.4 }}
-                src={tabMedia[activeTab].image}
+                src={getSafeImageUrl(tabMedia[activeTab].image)}
                 alt={tabMedia[activeTab].title}
                 referrerPolicy="no-referrer"
+                onError={handleImageError}
                 className="w-full h-full object-cover object-center brightness-95"
               />
             </AnimatePresence>

@@ -15,6 +15,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { getSafeImageUrl, handleImageError } from '../utils/imageHelper';
 
 export const ConfiguratorModal: React.FC = () => {
   const {
@@ -114,9 +115,10 @@ export const ConfiguratorModal: React.FC = () => {
               <AnimatePresence mode="wait">
                 <motion.img
                   key={currentColor.name}
-                  src={currentColor.image || product.images[0]}
+                  src={getSafeImageUrl(currentColor.image || product.images[0])}
                   alt={product.name}
                   referrerPolicy="no-referrer"
+                  onError={handleImageError}
                   initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 1.05 }}
